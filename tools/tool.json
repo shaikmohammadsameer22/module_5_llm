@@ -1,0 +1,35 @@
+[
+  {
+    "name": "get_weather",
+    "description": "Get current weather for a city",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "city": { "type": "string" }
+      },
+      "required": ["city"]
+    }
+  },
+  {
+    "name": "get_news",
+    "description": "Get latest news headlines for a topic",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "topic": { "type": "string" }
+      },
+      "required": ["topic"]
+    }
+  },
+  {
+    "name": "get_dictionary",
+    "description": "Get definition of a word",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "word": { "type": "string" }
+      },
+      "required": ["word"]
+    }
+  }
+]
