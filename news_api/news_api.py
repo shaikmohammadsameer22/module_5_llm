@@ -1,3 +1,7 @@
+"""
+Defines utilities to fetch news articles for a topic via NewsAPI and format them.
+"""
+
 import requests
 import os
 

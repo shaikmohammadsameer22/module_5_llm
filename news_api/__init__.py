@@ -1,0 +1,1 @@
+"""news_api package initializer."""

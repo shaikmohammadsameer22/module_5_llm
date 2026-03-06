@@ -1,3 +1,8 @@
+"""
+Main Streamlit application that wires the UI to the Groq AI client and tool router.
+Handles session state, message display, and user input.
+"""
+
 import streamlit as st
 import json
 import time

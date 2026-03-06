@@ -1,3 +1,8 @@
+"""
+Routes tool invocation requests to the appropriate API functions and handles formatting.
+Maintains a registry of allowed tools and their formatters.
+"""
+
 from weather_api.weather_api import get_weather_by_city, format_weather_data
 from news_api.news_api import get_news_by_topic, format_news_data
 from dictionary_api.dictionary_api import get_definition_by_word, format_dictionary_data

@@ -1,3 +1,7 @@
+"""
+Contains logic for retrieving word definitions from a public dictionary API and formatting results.
+"""
+
 import requests
 
 def get_definition_by_word(word):

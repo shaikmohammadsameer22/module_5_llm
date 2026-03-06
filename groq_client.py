@@ -1,3 +1,8 @@
+"""
+Wrapper around the Groq AI client providing a chat completion helper.
+Loads API key from environment and streams model responses.
+"""
+
 from groq import Groq
 import os
 from dotenv import load_dotenv

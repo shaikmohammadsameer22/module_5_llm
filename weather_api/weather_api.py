@@ -1,3 +1,7 @@
+"""
+Provides functions to query the OpenWeather API and format the returned data.
+"""
+
 import requests
 import os
 
@@ -6,7 +10,7 @@ def get_weather_by_city(city: str):
     base_url = 'https://api.openweathermap.org/data/2.5/weather'
 
     params = {
-        'q': city,  # <-- changed from city_name to city
+        'q': city,  
         'appid': api_key,
         'units': 'metric'
     }

@@ -1,3 +1,8 @@
+"""
+Module containing prompt templates and instructions used by the chatbot.
+Defines base prompts, tool instructions, and other templated messages.
+"""
+
 # # prompt = f""" You are a helpful assistant that helps the users on certain things like:/
 # # 1. You help the users to find whats the weather at a specific location. You can also provide the current temperature, humidity, and wind speed, air quality index etc. for that particular location.
 # # 2. You help the users to get the daily news updates on a specific topic. You can provide the latest news articles, headlines, and summaries related to that topic and also can provide a specific source.
