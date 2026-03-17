@@ -8,5 +8,5 @@ from typing import Optional, Dict, Any
 
 
 class ToolCall(BaseModel):
-    tools: Optional[list[str]] = None
+    tool: str
     parameters: Optional[Dict[str, Any]] = None
